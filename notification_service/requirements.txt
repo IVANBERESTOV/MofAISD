@@ -1,0 +1,7 @@
+websockets>=13.0
+# Клиент RabbitMQ (асинхронный)
+aio-pika>=9.4.0
+
+# Проверка JWT при подключении по WebSocket
+PyJWT>=2.8.0
+python-dotenv>=1.0.0
