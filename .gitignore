@@ -1,5 +1,9 @@
+/tech_sp/
 .idea
 .env
 *.env
 .venv/
 /venv/
+*pycache*/
+*.pyc
+/lab5-defense.md
